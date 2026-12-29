@@ -65,3 +65,5 @@ sqlite_path = "data/terminal.db"
 
 ## Suggested next-level upgrade
 For even stronger enterprise quality, introduce a domain-layer package (`domain/`) with Pydantic schemas for each row type (ledger, tms_trx, cache, history) and force schema validation before every write.
+
+hello
