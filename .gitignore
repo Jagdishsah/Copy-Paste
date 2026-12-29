@@ -1,0 +1,19 @@
+# Local credentials and environment
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+!.env.example
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local code exports
+/Code_Master.txt
+/.code-export-*.tmp

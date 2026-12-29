@@ -66,4 +66,19 @@ sqlite_path = "data/terminal.db"
 ## Suggested next-level upgrade
 For even stronger enterprise quality, introduce a domain-layer package (`domain/`) with Pydantic schemas for each row type (ledger, tms_trx, cache, history) and force schema validation before every write.
 
-hello
+
+## Export a local code snapshot
+
+Run the following command from the repository root:
+
+```bash
+python aggregator.py
+```
+
+The utility creates or refreshes `Code_Master.txt` with a sorted project tree and source-file contents. It excludes the `Data/` directory, Streamlit secrets, virtual environments, caches, symlinks and old code snapshots. Review the export for credentials or private information before sharing it; filename exclusions do not detect secrets embedded in source code.
+
+Run the export utility's regression tests without installing the application's dependencies:
+
+```bash
+python -m unittest discover -s tests -p "test_aggregator.py" -v
+```
